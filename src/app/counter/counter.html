@@ -1,0 +1,23 @@
+<main class="page">
+  <section class="counter-card" aria-labelledby="counter-title">
+    <header class="card-header">
+      <p class="eyebrow">Signal Store Demo</p>
+      <h1 id="counter-title">Counter</h1>
+      <p class="intro">A little progress, one click at a time.</p>
+      <p class="intro"> Doubled counter = {{this.counterStore.doubleCount()}}</p>
+    </header>
+
+    <div class="value-panel" aria-live="polite">
+      <span class="value-label">Current value</span>
+      <p class="counter-value">
+        {{counterStore.count()}}
+      </p>
+    </div>
+
+    <div class="actions" aria-label="Counter controls">
+      <button class="button button-decrement" (click)="this.counterStore.decrement()" type="button">− Decrement</button>
+      <button class="button button-reset" (click)="this.counterStore.reset()" type="button">Reset</button>
+      <button class="button button-increment" (click)="this.counterStore.increment()" type="button">+ Increment</button>
+    </div>
+  </section>
+</main>
